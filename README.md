@@ -2,11 +2,21 @@
 Demonstrates how to reproduce the issue in which the payload local api will not allow you to remove or override the sort on the `created_at` field.
 
 ## How to reproduce issue
-run
 
-    npm test
+```
+git clone https://github.com/dlandtaa/payload-sort-issue.git
+cd payload-sort-issue
+npm i
+cp .env.example .env
+```
 
-then look at console. You will see this line:
+Note you should probably open `.env` and update the `DATABASE_URI` setting.
+
+```
+npm test
+```
+
+Then look at console. You will see this line:
 
 ```
 Query: select "id", "f1", "updated_at", "created_at"
